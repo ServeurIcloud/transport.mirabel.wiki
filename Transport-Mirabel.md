@@ -1,0 +1,8 @@
+Bienvenue sur le Wiki officiel de la communauté Pi 
+
+Ces pages de wiki sont éditées et maintenues par la communauté des Modérateurs des Chats de Pi et ne sont pas des déclarations officielles de la Pi Core Team. Les demandes par courriel soumises par l'intermédiaire de ce site Web sont contrôlées par la Pi Core Team. 
+Le wiki de la communauté Pi Network est destiné à aider les Pioneers à dépanner et à résoudre un problème par eux-mêmes avant de commencer une demande par e-mail. L'objectif de notre système de demande par e-mail est de permettre aux Pioneers de signaler les bugs et de résoudre les problèmes liés à l'application ou à votre compte Pi qui ne sont pas couverts par le Wiki Communautaire. La Core Team accueillera volontiers vos questions et vos commentaires pertinents. 
+En raison du volume élevé de tickets, nous répondrons en priorité aux propositions constructives et aux problèmes critiques qui ne peuvent être traités par la FAQ, le Wiki Communautaire ou les Modérateurs des Chats de Pi, mais vos messages seront examinés par les membres de la Pi Core Team. 
+Pour toute question générale sur Pi Network, par exemple sur la manière de gagner des Pi ou sur le fonctionnement de l'application Pi, veuillez consulter la page de Foire Aux Questions : [Pi Network](https://minepi.com/faq?lang=fr)  
+Pour en savoir plus sur la mission, la vision et la stratégie à long terme de Pi Network, veuillez consulter le White Paper : [Pi Network](https://minepi.com/white-paper)  (en anglais).
+Si vous avez d'autres questions après avoir lu la FAQ ou le White Paper, veuillez vous rendre dans le chat de l’application Pi où les Modérateurs peuvent vous fournir des clarifications et des conseils de dépannage
